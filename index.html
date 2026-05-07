@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JC | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="img/icon.png">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="logo">JC<span></span></div> <!-- Simplified to JC in Indigo -->
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="theme-switch-wrapper">
+        <button id="theme-toggle" aria-label="Toggle Dark Mode">
+            <i class="bi bi-moon-stars"></i>
+        </button>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text reveal">
+    <span class="tag">Computer Science Student</span>
+    <h1>Hi, I'm <span>Janel Cabillo</span></h1>
+    <h2 class="typing-container"><span class="typing"></span></h2> <!-- Typing target -->
+    <p>I design and build clean, minimal, and modern web experiences with a focus on user-centric functionality.</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+  </div>
+
+  <div class="hero-img reveal">
+    <div class="circle-glow"></div>
+    <div class="img-container">
+        <img src="img/ProfPic.jpg" alt="Janel Cabillo">
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION WITH UPDATED ICONS -->
+<section id="skills" class="section reveal">
+  <p class="section-subtitle">Expertise</p>
+  <h2>Skills & Tools</h2>
+  <div class="grid">
+    <div class="card">
+      <i class="bi bi-braces"></i>
+      <h3>Language</h3>
+      <p>C#, HTML, CSS, JavaScript, TypeScript</p>
+    </div>
+    <div class="card">
+      <i class="bi bi-box-seam"></i>
+      <h3>Frameworks</h3>
+      <p>Bootstrap, Tailwind CSS, React</p>
+    </div>
+    <div class="card">
+      <i class="bi bi-database-fill-gear"></i>
+      <h3>Database</h3>
+      <p>MySQL, SSMS, phpMyAdmin</p>
+    </div>
+    <div class="card">
+      <i class="bi bi-cpu"></i>
+      <h3>Tools</h3>
+      <p>VS Code, GitHub, REST APIs, Figma, Canva</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS SECTION WITH UPDATED ICONS -->
+<section id="projects" class="section reveal">
+  <div class="section-subtitle">My Work</div>
+  <h2>Featured Projects</h2>
+
+  <div class="grid">
+    <div class="project-card no-img">
+      <div class="project-header">
+        <div class="project-icon-top">
+          <i class="bi bi-person-badge"></i>
+        </div>
+        <span class="role-tag">Sole Developer</span>
+      </div>
+      
+      <div class="project-content">
+        <h3>Student Information System</h3>
+        <p>Designed and developed a desktop-based academic management system with role-based access for handling student records and enrollment workflows.</p>
+        
+        <div class="project-tags">
+          <span>C#</span>
+          <span>WinForms</span>
+          <span>SQL Server</span>
+        </div>
+
+        <a href="https://github.com/janelcabillo/SISniPIAL" target="_blank" class="github-link">
+          <i class="bi bi-github"></i> Code
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card no-img">
+      <div class="project-header">
+        <div class="project-icon-top">
+          <i class="bi bi-cart-check"></i>
+        </div>
+        <span class="role-tag">Sole Developer</span>
+      </div>
+
+      <div class="project-content">
+        <h3>E-commerce Admin Management System</h3>
+        <p>Created an ASP.NET Razor Pages management system focused on inventory control, sales tracking, and order monitoring for administrators.</p>
+        
+        <div class="project-tags">
+          <span>ASP.NET RazorPages</span>
+          <span>C#</span>
+        </div>
+
+        <a href="https://github.com/nellyfial/RazorPagesShoe" target="_blank" class="github-link">
+          <i class="bi bi-github"></i> Code
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card no-img">
+      <div class="project-header">
+        <div class="project-icon-top">
+          <i class="bi bi-laptop"></i> </div>
+        <span class="role-tag">Graphic Designer</span>
+      </div>
+
+      <div class="project-content">
+        <h3>ONEFIT E-commerce System</h3>
+        <p>Designed a straightforward e-commerce website using HTML, CSS, JavaScript, and Bootstrap for showcasing products online.</p>
+        
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Bootstrap</span>
+        </div>
+
+        <a href="https://github.com/Kishwolf07/ONEFIT-e-commerce" target="_blank" class="github-link">
+          <i class="bi bi-github"></i> Code
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card no-img">
+  <div class="project-header">
+    <div class="project-icon-top">
+      <i class="bi bi-controller"></i> </div>
+    <span class="role-tag">UI Designer</span>
+  </div>
+
+  <div class="project-content">
+    <h3>Ragnarok Stat Simulator</h3>
+    <p>A specialized simulator for testing classic character builds. Features precise stat-cost formulas, attribute grids, and real-time status calculations.</p>
+    
+    <div class="project-tags">
+      <span>C#</span>
+      <span>Winforms</span>
+    </div>
+
+    <a href="https://github.com/Kishwolf07/Ragnarok-Simulator-skill" target="_blank" class="github-link">
+      <i class="bi bi-github"></i> Code
+    </a>
+  </div>
+</div>
+  </div>
+</section>
+
+<section id="contact" class="section reveal">
+  <p class="section-subtitle">Connection</p>
+  <h2>Let's Talk</h2>
+  <div class="contact">
+    <a href="mailto:ccs.janelcabillo@gmail.com" class="contact-item">
+      <i class="bi bi-envelope"></i>
+      <div>
+        <h4>Email</h4>
+        <p>ccs.janelcabillo@gmail.com</p>
+      </div>
+    </a>
+
+    <a href="tel:+639541498020" class="contact-item">
+      <i class="bi bi-telephone"></i>
+      <div>
+        <h4>Phone</h4>
+        <p>+63 954 149 8020</p>
+      </div>
+    </a>
+
+    <div class="contact-item no-link">
+      <i class="bi bi-github"></i>
+      <div>
+        <h4>GitHub Profiles</h4>
+        <div class="dual-links">
+          <a href="https://github.com/nellyfial" target="_blank">@nellyfial</a>
+          <span class="separator">•</span>
+          <a href="https://github.com/janelcabillo" target="_blank">@janelcabillo</a>
+        </div>
+      </div>
+    </div>
+
+    <a href="https://facebook.com/nellafial" target="_blank" class="contact-item">
+      <i class="bi bi-facebook"></i>
+      <div>
+        <h4>Facebook</h4>
+        <p>Janel Cabillo</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Janel Cabillo • Built with Passion</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
